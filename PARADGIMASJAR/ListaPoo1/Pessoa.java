@@ -1,4 +1,4 @@
-package ED1.PARADGIMASJAR;
+package ED1.PARADGIMASJAR.ListaPoo1;
 
 public class Pessoa extends Carro {
 	private String nome = "Maria";

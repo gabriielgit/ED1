@@ -1,4 +1,4 @@
-package ED1.PARADGIMASJAR;
+package ED1.PARADGIMASJAR.ListaPoo1;
 
 public class ListaPoo {
 	public static void main(String[] args) {
